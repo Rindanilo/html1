@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&family=League+Spartan:wght@789&display=swap');
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    background-color: aliceblue;
+    margin: 0;
+}
+#encabezado-principal{
+    font-family: "League Spartan", sans-serif;
+    background-color: #0dac22;
+    color: white;
+    padding: 20px; 
+    text-align: center; 
+}
+.seccion{
+     background: white;
+     margin: 20px;
+     padding: 30px;
+     border-radius: 20px;
+     box-shadow: 0px 0px 10px #0003;
+}
+.tarjeta{
+    background-color: rgb(231, 252, 243); 
+    padding: 15px; 
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+#formulario-contacto input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 7px;
+}
+.btn-principal{
+    background-color: rgb(51, 156, 98);
+    color: white;
+    border: none;
+    padding: 10px;
+}
+#pie-pagina{
+    background: #19d89f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
